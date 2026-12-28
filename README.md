@@ -10,11 +10,11 @@ Topsail combines real-time naval combat, ship boarding, open-world exploration, 
 
 ## Gameplay
 
-<img src="Screenshot1.jpg" width="100%">
+<img src="Screenshot1.png" width="100%">
 
 <p align="center">
-  <img src="Screenshot2.jpg" width="49%">
-  <img src="Screenshot3.jpg" width="49%">
+  <img src="Screenshot2.png" width="49%">
+  <img src="Screenshot3.png" width="49%">
 </p>
 
 
