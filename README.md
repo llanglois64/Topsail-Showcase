@@ -43,11 +43,21 @@ Data-driven upgrade architecture using ScriptableObjects, supporting stackable m
 - Universal Render Pipeline (URP)
 - Git
 
+
 ## Code Samples
 
-Selected source code demonstrating individual technical systems is included in this repository.
+Selected adaptations of production systems, simplified for
+readability and to remove game-specific dependencies.
 
-The complete project remains private.
+| System | Technical Focus |
+|---|---|
+| [Ocean Simulation](CodeSamples/OceanSimulation.cs) | Wave superposition, phase continuity, surface normals |
+| [Ship Physics](CodeSamples/ShipPhysics.cs) | Multi-point buoyancy, directional drag, steering |
+| [Combat Director](CodeSamples/CombatDirector.cs) | Weighted sampling, exponential costs, spatial distribution |
+
+These illustrative samples have not been independently
+runtime-tested. The complete production source remains private.
+
 
 ## Development
 
