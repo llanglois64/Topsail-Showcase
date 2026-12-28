@@ -7,6 +7,17 @@ A 3D pirate roguelite currently in development using Unity and C#.
 
 Topsail combines real-time naval combat, ship boarding, open-world exploration, and roguelite progression within a dynamic ocean environment.
 
+
+## Gameplay
+
+<img src="Screenshot1.jpg" width="100%">
+
+<p align="center">
+  <img src="Screenshot2.jpg" width="49%">
+  <img src="Screenshot3.jpg" width="49%">
+</p>
+
+
 ## Technical Highlights
 
 ### Ocean & Ship Simulation
